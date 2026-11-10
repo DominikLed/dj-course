@@ -435,6 +435,11 @@ export interface components {
              * @example BUSINESS
              */
             customer_type?: string | null;
+            /**
+             * @description Customer nationality (country name)
+             * @example Poland
+             */
+            nationality?: string | null;
             /** @description Hypermedia links for related resources */
             _links?: {
                 /**
@@ -505,6 +510,11 @@ export interface components {
              * @example BUSINESS
              */
             customer_type?: string | null;
+            /**
+             * @description Customer nationality (country name)
+             * @example Poland
+             */
+            nationality?: string | null;
             /**
              * @description Customer address
              * @example 75968 Villageshire, St. Louis, New Hampshire 86673
@@ -1211,6 +1221,7 @@ export interface operations {
                      *           "email": "forestraynor@bauch.io",
                      *           "phone": "8082482608",
                      *           "customer_type": "BUSINESS",
+                     *           "nationality": "Poland",
                      *           "_links": {
                      *             "orders": "http://localhost:3000/transportation-orders?customer_id=1"
                      *           }
@@ -1222,6 +1233,7 @@ export interface operations {
                      *           "email": "jazminfadel@klein.io",
                      *           "phone": "5768528684",
                      *           "customer_type": "INDIVIDUAL",
+                     *           "nationality": "Germany",
                      *           "_links": {
                      *             "orders": "http://localhost:3000/transportation-orders?customer_id=2"
                      *           }
@@ -1271,6 +1283,7 @@ export interface operations {
                      *       "email": "forestraynor@bauch.io",
                      *       "phone": "8082482608",
                      *       "customer_type": "BUSINESS",
+                     *       "nationality": "Poland",
                      *       "address": "75968 Villageshire, St. Louis, New Hampshire 86673",
                      *       "version": 1,
                      *       "orders": [

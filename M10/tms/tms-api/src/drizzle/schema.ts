@@ -52,6 +52,7 @@ export const customers = pgTable(
     email: varchar('email', { length: 100 }),
     phone: varchar('phone', { length: 20 }),
     customerType: varchar('customer_type', { length: 20 }),
+    nationality: varchar('nationality', { length: 50 }),
     address: varchar('address', { length: 255 }),
     version: integer('version').default(1).notNull(),
   },

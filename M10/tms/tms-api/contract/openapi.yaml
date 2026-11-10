@@ -54,6 +54,7 @@ paths:
                     email: forestraynor@bauch.io
                     phone: '8082482608'
                     customer_type: BUSINESS
+                    nationality: Poland
                     _links:
                       orders: http://localhost:3000/transportation-orders?customer_id=1
                   - id: 2
@@ -62,6 +63,7 @@ paths:
                     email: jazminfadel@klein.io
                     phone: '5768528684'
                     customer_type: INDIVIDUAL
+                    nationality: Germany
                     _links:
                       orders: http://localhost:3000/transportation-orders?customer_id=2
                 pagination:
@@ -96,6 +98,7 @@ paths:
                 email: forestraynor@bauch.io
                 phone: '8082482608'
                 customer_type: BUSINESS
+                nationality: Poland
                 address: 75968 Villageshire, St. Louis, New Hampshire 86673
                 version: 1
                 orders:
@@ -1059,6 +1062,12 @@ components:
           maxLength: 20
           description: Customer classification (e.g. BUSINESS, INDIVIDUAL)
           example: BUSINESS
+        nationality:
+          type: string
+          nullable: true
+          maxLength: 50
+          description: Customer nationality (country name)
+          example: Poland
         _links:
           type: object
           description: Hypermedia links for related resources
@@ -1148,6 +1157,12 @@ components:
           maxLength: 20
           description: Customer classification (e.g. BUSINESS, INDIVIDUAL)
           example: BUSINESS
+        nationality:
+          type: string
+          nullable: true
+          maxLength: 50
+          description: Customer nationality (country name)
+          example: Poland
         address:
           type: string
           nullable: true

@@ -98,6 +98,12 @@ export interface CustomerListItem {
    * @example "BUSINESS"
    */
   customer_type?: string | null;
+  /**
+   * Customer nationality (country name)
+   * @maxLength 50
+   * @example "Poland"
+   */
+  nationality?: string | null;
   /** Hypermedia links for related resources */
   _links?: {
     /**
@@ -177,6 +183,12 @@ export interface CustomerDetail {
    * @example "BUSINESS"
    */
   customer_type?: string | null;
+  /**
+   * Customer nationality (country name)
+   * @maxLength 50
+   * @example "Poland"
+   */
+  nationality?: string | null;
   /**
    * Customer address
    * @maxLength 255

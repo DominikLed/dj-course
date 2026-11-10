@@ -43,6 +43,12 @@ export interface CustomerListItem {
    * @nullable
    */
   customer_type?: string | null;
+  /**
+   * Customer nationality (country name)
+   * @maxLength 50
+   * @nullable
+   */
+  nationality?: string | null;
   /** Hypermedia links for related resources */
   _links?: _CustomerListItemLinks;
 }

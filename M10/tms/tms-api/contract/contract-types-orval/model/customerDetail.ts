@@ -44,6 +44,12 @@ export interface CustomerDetail {
    */
   customer_type?: string | null;
   /**
+   * Customer nationality (country name)
+   * @maxLength 50
+   * @nullable
+   */
+  nationality?: string | null;
+  /**
    * Customer address
    * @maxLength 255
    * @nullable

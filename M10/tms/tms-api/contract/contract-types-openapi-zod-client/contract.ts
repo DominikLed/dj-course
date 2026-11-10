@@ -8,6 +8,7 @@ const CustomerListItem = z
     email: z.string().max(100).nullish(),
     phone: z.string().max(20).nullish(),
     customer_type: z.string().max(20).nullish(),
+    nationality: z.string().max(50).nullish(),
     _links: z.object({ orders: z.string() }).partial().passthrough().optional(),
   })
   .passthrough();
@@ -39,6 +40,7 @@ const CustomerDetail = z
     email: z.string().max(100).nullish(),
     phone: z.string().max(20).nullish(),
     customer_type: z.string().max(20).nullish(),
+    nationality: z.string().max(50).nullish(),
     address: z.string().max(255).nullish(),
     version: z.number().int(),
     orders: z.array(CustomerOrderSummary),

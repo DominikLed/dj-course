@@ -8,6 +8,7 @@ type CustomerListItem = {
   email: string | null;
   phone: string | null;
   customer_type: string | null;
+  nationality: string | null;
 };
 
 type GetCustomersDbParams = {
@@ -38,7 +39,7 @@ export const getCustomers = async (
     const total = countResult.rows[0]?.total ?? 0;
 
     const dataQuery = `
-      SELECT id, first_name, last_name, email, phone, customer_type
+      SELECT id, first_name, last_name, email, phone, customer_type, nationality
       FROM customers
       ${whereClause}
       ORDER BY id
@@ -70,7 +71,7 @@ export type CustomerOrderSummary = {
 export const getCustomerById = async (id: string) => {
   try {
     const { rows } = await pool.query(
-      'SELECT id, first_name, last_name, email, phone, customer_type, address, version FROM customers WHERE id = $1',
+      'SELECT id, first_name, last_name, email, phone, customer_type, nationality, address, version FROM customers WHERE id = $1',
       [id]
     );
     return rows[0];
