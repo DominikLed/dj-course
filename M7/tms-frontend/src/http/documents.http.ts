@@ -1,4 +1,4 @@
-import { Document, DocumentEntity, mockDocuments, getDocumentEntities } from '../model/documents';
+import { Document, DocumentEntity, mockDocuments, getDocumentEntities } from '../model';
 import { createApiResponse, simulateApiError } from './http-utils';
 
 /**

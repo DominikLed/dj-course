@@ -40,6 +40,12 @@ export default defineConfig({
       use: { ...devices['Desktop Chrome'] },
     },
 
+    /* Locally installed Google Chrome — no browser download needed. */
+    {
+      name: 'chrome',
+      use: { ...devices['Desktop Chrome'], channel: 'chrome', video: 'off' },
+    },
+
     {
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
